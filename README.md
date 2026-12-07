@@ -93,9 +93,9 @@ Amazon CloudWatch monitors infrastructure metrics, while a custom self-healing m
              NOTIFICATION             RECOVERY
 ```
 
-## ⚙️ Project Implementation
+## ⚙️ Project Implementation:
 
-### Phase 1 – Spring Boot Application
+### Phase 1 – Spring Boot Application:
 
 - Developed a Spring Boot application using Java 21 and Maven.
 - Created application health-check endpoints.
