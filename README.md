@@ -45,7 +45,7 @@ Amazon CloudWatch monitors infrastructure metrics, while a custom self-healing m
 | Version Control | Git, GitHub |
 | Operating System | Ubuntu, Windows 11 |
 
-## 🏗️ Project Architecture
+## 🏗️ Project Architecture:
 
 ```text
                  DEVELOPER
