@@ -110,7 +110,7 @@ Amazon CloudWatch monitors infrastructure metrics, while a custom self-healing m
 | `/version` | Application version |
 | `/actuator/health` | Spring Boot health check |
 
-### Phase 2 – Docker & Jenkins CI/CD
+### Phase 2 – Docker & Jenkins CI/CD:
 
 - Created Dockerfile for application containerization.
 - Configured Jenkins pipeline.
@@ -118,7 +118,7 @@ Amazon CloudWatch monitors infrastructure metrics, while a custom self-healing m
 - Automated Docker image creation.
 - Configured application deployment and health checks.
 
-### Phase 3 – AWS ECR Integration
+### Phase 3 – AWS ECR Integration:
 
 - Created a private Amazon ECR repository.
 - Configured IAM permissions for Jenkins EC2.
