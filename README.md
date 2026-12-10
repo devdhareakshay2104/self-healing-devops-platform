@@ -131,7 +131,7 @@ Amazon CloudWatch monitors infrastructure metrics, while a custom self-healing m
 273804046923.dkr.ecr.us-east-1.amazonaws.com/self-healing-app
 ```
 
-### Phase 4 – Terraform Infrastructure Provisioning
+### Phase 4 – Terraform Infrastructure Provisioning:
 
 Provisioned AWS infrastructure using Terraform.
 
@@ -170,7 +170,7 @@ terraform apply
 terraform output
 ```
 
-### Phase 5 – Ansible Configuration & Deployment
+### Phase 5 – Ansible Configuration & Deployment:
 
 Used Ubuntu WSL as the Ansible control node and AWS EC2 as the managed node.
 
