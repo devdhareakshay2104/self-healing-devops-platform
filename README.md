@@ -195,7 +195,7 @@ ansible-playbook -i inventory.ini install-docker.yml
 ansible-playbook -i inventory.ini deploy-app.yml
 ```
 
-### Phase 6 – AWS CloudWatch Monitoring
+### Phase 6 – AWS CloudWatch Monitoring:
 
 Integrated CloudWatch Agent with the application EC2 instance.
 
@@ -207,7 +207,7 @@ Integrated CloudWatch Agent with the application EC2 instance.
 
 **CloudWatch namespace:** `CWAgent`
 
-### Phase 7 – Self-Healing Automation
+### Phase 7 – Self-Healing Automation:
 
 Implemented automated application health monitoring and Docker container recovery using Bash scripting, systemd, and Ansible.
 
